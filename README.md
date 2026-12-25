@@ -7,8 +7,6 @@
 
 </div>
 
-## About Me
-
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Josefin+Sans&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=I+ENGINEER+ML+AND+SOFTWARE+SYSTEMS;BUILD.+TEST.+REFINE.;FROM+IDEA+TO+WORKING+SOLUTION" alt="I engineer ML and software systems" />
 </p>
