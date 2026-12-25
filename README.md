@@ -7,9 +7,35 @@
 
 </div>
 
+## About Me
+
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Josefin+Sans&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=I+ENGINEER+ML+AND+SOFTWARE+SYSTEMS;BUILD.+TEST.+REFINE.;FROM+IDEA+TO+WORKING+SOLUTION" alt="I engineer ML and software systems" />
 </p>
+
+<details open>
+<summary><b>🧠 What I engineer</b></summary>
+<br>
+
+I engineer machine learning and software systems, from computer vision and deep learning models in Python, PyTorch and OpenCV to applications built with Java, C++, JavaScript, PHP, React and Bootstrap. On the data side, I work with MySQL, PostgreSQL and MongoDB.
+
+</details>
+
+<details>
+<summary><b>⚙️ How I approach problems</b></summary>
+<br>
+
+I break problems down, then build, test and refine.
+
+</details>
+
+<details>
+<summary><b>🤝 How I work</b></summary>
+<br>
+
+I learn new tools quickly, communicate clearly, work well in teams and take ownership from the first idea to the working solution.
+
+</details>
 
 ## Selected Work
 
