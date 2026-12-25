@@ -37,9 +37,3 @@
 **Click the picture to play.**
 
 <a href="https://devsa4.github.io/devsa4/game.html"><img src="dodge.svg" width="100%" alt="Play Meteor Dodge" /></a>
-
-## 🪐 Fun Facts
-
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Josefin+Sans&size=20&duration=3500&pause=1500&color=5FB3B3&center=true&vCenter=true&width=700&lines=A+day+on+Venus+is+longer+than+its+year.;In+1947%2C+a+real+moth+was+logged+as+a+computer+%E2%80%9Cbug%E2%80%9D.;Moon+footprints+could+last+for+millions+of+years." alt="A day on Venus is longer than its year. In 1947, a real moth was logged as a computer “bug”. Moon footprints could last for millions of years." />
-</p>
