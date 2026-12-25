@@ -7,6 +7,8 @@
 
 </div>
 
+## About Me
+
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Josefin+Sans&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=I+ENGINEER+ML+AND+SOFTWARE+SYSTEMS;BUILD.+TEST.+REFINE.;FROM+IDEA+TO+WORKING+SOLUTION" alt="I engineer ML and software systems" />
 </p>
@@ -37,3 +39,9 @@
 **Click the picture to play.**
 
 <a href="https://devsa4.github.io/devsa4/game.html"><img src="dodge.svg" width="100%" alt="Play Meteor Dodge" /></a>
+
+
+
+<p align="center">
+<img src="saturn-glow.svg" width="100%" alt="Saturn and its rings" />
+</p>
