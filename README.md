@@ -1,16 +1,18 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**devsa4/devsa4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="header.svg" width="100%" alt="Devang Saklani, Dehradun, India" />
 
-Here are some ideas to get you started:
+<a href="https://linkedin.com/in/devang-saklani"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn" /></a>&nbsp;&nbsp;
+<a href="https://github.com/devsa4"><img src="https://skillicons.dev/icons?i=github" width="44" alt="GitHub" /></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## Selected Work
+
+<a href="https://github.com/devsa4/EdgeCV-Driver-Monitoring-System"><img src="project-1.svg" width="100%" alt="EDGECV DRIVER MONITORING: Real-time computer vision on the edge" /></a>
+
+<a href="https://github.com/devsa4/Alzheimer-Classification-and-Study-on-Class-Imbalance"><img src="project-2.svg" width="100%" alt="ALZHEIMER CLASSIFICATION: CBAM attention CNNs under extreme class imbalance" /></a>
+
+<a href="https://github.com/devsa4/An-AI-powered-Emergency-Resource-and-Allocation-System"><img src="project-3.svg" width="100%" alt="EMERGENCY RESOURCE ALLOCATION: AI decision system for emergency response" /></a>
+
+<a href="https://github.com/devsa4/Food-Recommendation-Using-Text-Classification"><img src="project-4.svg" width="100%" alt="FOOD RECOMMENDATION: NLP, sentiment analysis and text classifiers" /></a>
