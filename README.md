@@ -21,6 +21,8 @@
 
 Your signal is fading. The satellite is hiding behind one of these planets. **Click one to scan it.**
 
+<img src="game.svg" width="100%" alt="A satellite orbiting three planets" />
+
 <details>
 <summary>🔴 <b>Scan the red planet</b></summary>
 <br>
@@ -53,7 +55,9 @@ Static… try again.
 <details>
 <summary>📻 <b>42 MHz</b></summary>
 
-🛰️ **Satellite recovered. You win!** ✨
+🛰️ **Satellite recovered!**
+
+<img src="win.svg" width="100%" alt="You win!" />
 
 </details>
 
