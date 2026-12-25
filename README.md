@@ -15,7 +15,7 @@
 
 <a href="https://github.com/devsa4/An-AI-powered-Emergency-Resource-and-Allocation-System"><img src="project-3.svg" width="100%" alt="EMERGENCY RESOURCE ALLOCATION: AI decision system for emergency response" /></a>
 
-<a href="https://github.com/devsa4/CO-PLANT-Integrated-Multimodal-Reasoning-for-Co-Existing-Plant-Condition-Identification"><img src="project-4.svg" width="100%" alt="CO-PLANT: Integrated Multimodal Reasoning for Co-Existing Plant Conditions" /></a>
+<a href="https://github.com/devsa4/CO-PLANT-Integrated-Multimodal-Reasoning-for-Co-Existing-Plant-Condition-Identification"><img src="co-plant.svg" width="100%" alt="CO-PLANT: Integrated Multimodal Reasoning for Co-Existing Plant Conditions" /></a>
 
 ## ☄️ Meteor Dodge
 
