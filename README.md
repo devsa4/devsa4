@@ -7,6 +7,12 @@
 
 </div>
 
+## About Me
+
+I engineer machine learning and software systems, from computer vision and deep learning models in Python, PyTorch and OpenCV to applications built with Java, C++, JavaScript, PHP, React and Bootstrap. On the data side, I work with MySQL, PostgreSQL and MongoDB.
+
+I approach problems methodically: break them down, build, test and refine. I learn new tools quickly, communicate clearly, work well in teams and take ownership from the first idea to the working solution.
+
 ## Selected Work
 
 <a href="https://github.com/devsa4/EdgeCV-Driver-Monitoring-System"><img src="project-1.svg" width="100%" alt="EDGECV DRIVER MONITORING: Real-time computer vision on the edge" /></a>
@@ -21,7 +27,6 @@
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,java,cpp,php,pytorch,opencv,js,css,bootstrap,react,vite,mysql,postgres,mongodb,git,github&perline=8" alt="Python, PyTorch, OpenCV, JavaScript, React, Vite, Git, GitHub, Java, CSS, MySQL, PostgreSQL, Bootstrap, MongoDB, C++, PHP" />
-<br><br>
 </p>
 
 ## ☄️ Meteor Dodge
