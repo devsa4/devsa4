@@ -7,8 +7,6 @@
 
 </div>
 
-## About Me
-
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Josefin+Sans&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=I+ENGINEER+ML+AND+SOFTWARE+SYSTEMS;BUILD.+TEST.+REFINE.;FROM+IDEA+TO+WORKING+SOLUTION" alt="I engineer ML and software systems" />
 </p>
@@ -23,7 +21,6 @@
 
 <a href="https://github.com/devsa4/CO-PLANT-Integrated-Multimodal-Reasoning-for-Co-Existing-Plant-Condition-Identification"><img src="co-plant.svg" width="100%" alt="CO-PLANT: Integrated Multimodal Reasoning for Co-Existing Plant Conditions" /></a>
 
-## ✨ Quote
 
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Josefin+Sans&size=20&duration=3500&pause=1500&color=E2B96F&center=true&vCenter=true&width=700&lines=%E2%80%9Cbetween+the+noise+and+the+signal%2C+something+always+rhymes.%E2%80%9D" alt="Between the noise and the signal, something always rhymes" />
