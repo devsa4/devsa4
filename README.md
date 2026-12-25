@@ -20,9 +20,9 @@
 ## Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,pytorch,opencv,js,css,react,vite,mysql,postgres,git,github&perline=6" alt="Python, PyTorch, OpenCV, JavaScript, React, Vite, Git, GitHub, Java, CSS, MySQL, PostgreSQL" />
+<img src="https://skillicons.dev/icons?i=python,java,pytorch,opencv,js,css,bootstrap,react,vite,mysql,postgres,mongodb,git,github&perline=6" alt="Python, PyTorch, OpenCV, JavaScript, React, Vite, Git, GitHub, Java, CSS, MySQL, PostgreSQL, Bootstrap, MongoDB" />
 <br><br>
-<img src="https://img.shields.io/badge/RAG-Retrieval--Augmented_Generation-7C3AED?style=for-the-badge" alt="RAG" />
+<img src="https://img.shields.io/badge/ChromaDB-242938?style=for-the-badge" alt="ChromaDB" />
 </p>
 
 ## ☄️ Meteor Dodge
