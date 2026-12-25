@@ -17,55 +17,92 @@
 
 <a href="https://github.com/devsa4/Food-Recommendation-Using-Text-Classification"><img src="project-4.svg" width="100%" alt="FOOD RECOMMENDATION: NLP, sentiment analysis and text classifiers" /></a>
 
-## 🚀 Mission: Find the Lost Satellite
+## ☄️ Meteor Dodge
 
-Your signal is fading. The satellite is hiding behind one of these planets. **Click one to scan it.**
+Survive three waves to win.
 
-<img src="game.svg" width="100%" alt="A satellite orbiting three planets" />
+<img src="dodge.svg" width="100%" alt="A spaceship dodging meteors" />
+
+**Wave 1:** pick a direction.
 
 <details>
-<summary>🔴 <b>Scan the red planet</b></summary>
+<summary><b>⬅️ Left</b></summary>
 <br>
 
-☄️ Only asteroids here. Close this and try another planet.
+💥 **Crash!** Close this and try another way.
 
 </details>
 
 <details>
-<summary>🔵 <b>Scan the blue planet</b></summary>
+<summary><b>⬆️ Straight</b></summary>
 <br>
 
-👽 A friendly alien says: “Not here. Look near the rings.”
+✅ Dodged it!
+
+**Wave 2:** pick a direction.
+
+<details>
+<summary><b>⬅️ Left</b></summary>
+<br>
+
+💥 **Crash!** Close this and try another way.
 
 </details>
 
 <details>
-<summary>🪐 <b>Scan the ringed planet</b></summary>
+<summary><b>⬆️ Straight</b></summary>
 <br>
 
-📡 Signal detected! Choose a frequency to reach the satellite. Hint: the answer to life, the universe and everything.
-
-<details>
-<summary>📻 <b>7 MHz</b></summary>
-
-Static… try again.
+💥 **Crash!** Close this and try another way.
 
 </details>
 
 <details>
-<summary>📻 <b>42 MHz</b></summary>
+<summary><b>➡️ Right</b></summary>
+<br>
 
-🛰️ **Satellite recovered!**
+✅ Dodged it!
+
+**Wave 3:** pick a direction.
+
+<details>
+<summary><b>⬅️ Left</b></summary>
+<br>
+
+🏆 **You escaped the meteor storm!**
 
 <img src="win.svg" width="100%" alt="You win!" />
 
 </details>
 
 <details>
-<summary>📻 <b>99 MHz</b></summary>
+<summary><b>⬆️ Straight</b></summary>
+<br>
 
-You tuned into alien pop music. Try again.
+💥 **Crash!** Close this and try another way.
 
 </details>
+
+<details>
+<summary><b>➡️ Right</b></summary>
+<br>
+
+💥 **Crash!** Close this and try another way.
+
+</details>
+
+
+
+</details>
+
+
+
+</details>
+
+<details>
+<summary><b>➡️ Right</b></summary>
+<br>
+
+💥 **Crash!** Close this and try another way.
 
 </details>
