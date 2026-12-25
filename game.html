@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meteor Dodge</title>
+<style>html,body{margin:0;height:100%;background:#05060F;overflow:hidden}canvas{display:block;width:100%;height:100%;touch-action:none;background:radial-gradient(ellipse at 20% 30%,#4c1d9588,transparent 55%),radial-gradient(ellipse at 80% 70%,#0369a166,transparent 55%)}</style></head><body>
+<canvas id="c"></canvas><script>
+const c=document.getElementById('c'),g=c.getContext('2d');
+let W,H,ship,rocks,score,best=0,state='start',dir=0,target=null,last=0,spawn=0,over=0;
+const stars=Array.from({length:120},()=>[Math.random(),Math.random(),Math.random()*2]);
+function size(){W=c.width=innerWidth;H=c.height=innerHeight;ship=W/2}
+addEventListener('resize',size);size();rocks=[];score=0;
+function start(){if(performance.now()-over<600)return;rocks=[];score=0;ship=W/2;state='play'}
+const keys={ArrowLeft:-1,a:-1,ArrowRight:1,d:1};
+addEventListener('keydown',e=>{if(keys[e.key]){dir=keys[e.key];target=null}if(state!=='play'&&(e.key===' '||e.key==='Enter'))start()});
+addEventListener('keyup',e=>{if(keys[e.key]===dir)dir=0});
+c.addEventListener('pointerdown',e=>{if(state!=='play')start();target=e.clientX});
+c.addEventListener('pointermove',e=>{if(e.buttons||e.pointerType==='mouse')target=e.clientX});
+function text(t,y,s){g.fillStyle='#fff';g.font=s+'px sans-serif';g.textAlign='center';g.fillText(t,W/2,y,W-20)}
+function loop(t){
+ const dt=Math.min((t-last)/1000,.05);last=t;g.clearRect(0,0,W,H);
+ g.fillStyle='#fff';for(const s of stars){s[1]=(s[1]+dt*.03*s[2])%1;g.fillRect(s[0]*W,s[1]*H,s[2],s[2])}
+ const y=H-70;
+ if(state==='play'){
+  score+=dt*10;spawn-=dt;
+  if(spawn<0){const r=14+Math.random()*24;rocks.push({x:Math.random()*W,y:-r,r,v:180+Math.random()*120+score});spawn=Math.max(.16,.7-score/600)*Math.min(2,900/W)}
+  if(target!==null)ship+=Math.max(-600*dt,Math.min(600*dt,target-ship));else ship+=dir*500*dt;
+  ship=Math.max(18,Math.min(W-18,ship));
+  for(const r of rocks){r.y+=r.v*dt;if(Math.hypot(r.x-ship,r.y-y)<r.r+13){state='over';over=t;best=Math.max(best,Math.floor(score))}}
+  rocks=rocks.filter(r=>r.y<H+r.r);
+ }
+ for(const r of rocks){g.fillStyle='#8B6F5C';g.beginPath();g.arc(r.x,r.y,r.r,0,7);g.fill();g.fillStyle='#5C4638';g.beginPath();g.arc(r.x-r.r/4,r.y-r.r/5,r.r/4,0,7);g.fill()}
+ g.fillStyle='#F59E0B';g.beginPath();g.moveTo(ship-8,y+12);g.lineTo(ship,y+26+Math.random()*10);g.lineTo(ship+8,y+12);g.fill();
+ g.fillStyle='#E6EDF3';g.beginPath();g.moveTo(ship,y-26);g.lineTo(ship+18,y+14);g.lineTo(ship-18,y+14);g.fill();
+ text('Score '+Math.floor(score)+'   Best '+best,34,20);
+ if(state!=='play'){text(state==='over'?'CRASH!':'METEOR DODGE',H/2-30,44);text('Tap or press Space to '+(state==='over'?'retry':'start'),H/2+10,20);text('Steer with arrow keys, mouse or finger',H/2+42,16)}
+ requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+</script></body></html>
