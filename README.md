@@ -16,3 +16,52 @@
 <a href="https://github.com/devsa4/An-AI-powered-Emergency-Resource-and-Allocation-System"><img src="project-3.svg" width="100%" alt="EMERGENCY RESOURCE ALLOCATION: AI decision system for emergency response" /></a>
 
 <a href="https://github.com/devsa4/Food-Recommendation-Using-Text-Classification"><img src="project-4.svg" width="100%" alt="FOOD RECOMMENDATION: NLP, sentiment analysis and text classifiers" /></a>
+
+## 🚀 Mission: Find the Lost Satellite
+
+Your signal is fading. The satellite is hiding behind one of these planets. **Click one to scan it.**
+
+<details>
+<summary>🔴 <b>Scan the red planet</b></summary>
+<br>
+
+☄️ Only asteroids here. Close this and try another planet.
+
+</details>
+
+<details>
+<summary>🔵 <b>Scan the blue planet</b></summary>
+<br>
+
+👽 A friendly alien says: “Not here. Look near the rings.”
+
+</details>
+
+<details>
+<summary>🪐 <b>Scan the ringed planet</b></summary>
+<br>
+
+📡 Signal detected! Choose a frequency to reach the satellite. Hint: the answer to life, the universe and everything.
+
+<details>
+<summary>📻 <b>7 MHz</b></summary>
+
+Static… try again.
+
+</details>
+
+<details>
+<summary>📻 <b>42 MHz</b></summary>
+
+🛰️ **Satellite recovered. You win!** ✨
+
+</details>
+
+<details>
+<summary>📻 <b>99 MHz</b></summary>
+
+You tuned into alien pop music. Try again.
+
+</details>
+
+</details>
