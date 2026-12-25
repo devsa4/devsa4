@@ -17,6 +17,12 @@
 
 <a href="https://github.com/devsa4/CO-PLANT-Integrated-Multimodal-Reasoning-for-Co-Existing-Plant-Condition-Identification"><img src="co-plant.svg" width="100%" alt="CO-PLANT: Integrated Multimodal Reasoning for Co-Existing Plant Conditions" /></a>
 
+## Tech Stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,pytorch,opencv,js,react,vite,git,github&perline=8" alt="Python, PyTorch, OpenCV, JavaScript, React, Vite, Git, GitHub" />
+</p>
+
 ## ☄️ Meteor Dodge
 
 **Click the picture to play.**
