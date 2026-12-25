@@ -28,6 +28,9 @@
 <img src="https://readme-typing-svg.demolab.com?font=Josefin+Sans&size=20&duration=3500&pause=1500&color=E2B96F&center=true&vCenter=true&width=700&lines=%E2%80%9Cbetween+the+noise+and+the+signal%2C+something+always+rhymes.%E2%80%9D" alt="Between the noise and the signal, something always rhymes" />
 </p>
 
+<p align="center">
+<img src="saturn-glow.svg" width="100%" alt="Saturn and its rings" />
+</p>
 ## Tech Stack
 
 <p align="center">
@@ -42,6 +45,3 @@
 
 
 
-<p align="center">
-<img src="saturn-glow.svg" width="100%" alt="Saturn and its rings" />
-</p>
